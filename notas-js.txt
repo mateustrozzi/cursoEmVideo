@@ -1,0 +1,12 @@
+bibliografia:
+
+Javascript - o guia definitivo
+Javascript - guia do programador
+
+guia do mozilla e ecma
+
+Exemplos dev-mode:
+
+document.getElementById('logo-svg').style.visibility = 'hidden'; //ocultar logo (usado o xpath)
+document.getElementById('logo-svg').style.filter = 'grayscale(100%)'; // escala de cinza
+document.body.style.color = 'red'; // fonte do body em vermelho

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 01 - Aula 04</title>
+    <style>
+        body{
+            background-color: #1A1A1A;
+            color: #FFF;
+            font: 20pt Arial;
+        }
+        h2{
+            font: 20pt 'Comic Sans';
+        }
+        h6{
+            color: rgb(17, 255, 0);
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello World!</h1>
+    <h2 id="fuja">Clique para fugir da maldição!</h2>
+    <p>Pronto, me livrei da maldição..</p>
+    <script>
+        const subtitulo = document.querySelector('h2');
+        subtitulo.style.color = 'cyan';
+        subtitulo.style.cursor = 'pointer';
+        subtitulo.addEventListener('click', () =>  {
+            const corpo = document.body;
+            corpo.style.background = '#031029';
+            document.querySelector('p').style.display = 'none';
+            document.querySelector('#fuja').innerHTML = 'Pronto! Nos livramos da maldição!';
+            document.querySelector('#fuja').style.color = '#f75eff';
+            const texto = document.createElement('h6');
+            texto.textContent = 'Porque função de alerta é muito simples...';
+            corpo.appendChild(texto);
+        });
+    </script>
+</body>
+</html>

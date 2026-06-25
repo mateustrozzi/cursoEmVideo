@@ -14,27 +14,28 @@
             font: 20pt 'Comic Sans';
         }
         h6{
-            color: rgb(17, 255, 0);
+            color: rgb(17, 255, 0); /*controla o estilo antes de criá-lo via script */
         }
     </style>
 </head>
 <body>
+    <!--nos próximos exercícios far-se-á em arquivos separados para limpar a bagunça-->
     <h1>Hello World!</h1>
     <h2 id="fuja">Clique para fugir da maldição!</h2>
     <p>Pronto, me livrei da maldição..</p>
     <script>
         const subtitulo = document.querySelector('h2');
-        subtitulo.style.color = 'cyan';
-        subtitulo.style.cursor = 'pointer';
+        subtitulo.style.color = 'cyan'; //altera a cor em tempo de execução
+        subtitulo.style.cursor = 'pointer'; //torna clicável
         subtitulo.addEventListener('click', () =>  {
             const corpo = document.body;
             corpo.style.background = '#031029';
-            document.querySelector('p').style.display = 'none';
-            document.querySelector('#fuja').innerHTML = 'Pronto! Nos livramos da maldição!';
-            document.querySelector('#fuja').style.color = '#f75eff';
-            const texto = document.createElement('h6');
+            document.querySelector('p').style.display = 'none'; //oculta o antigo parágrafo
+            document.querySelector('#fuja').innerHTML = 'Pronto! Nos livramos da maldição!'; //Altera o conteúdo do h2 em tempo de execução
+            document.querySelector('#fuja').style.color = '#f75eff'; //Altera a cor do h2
+            const texto = document.createElement('h6'); //injeta um h6 
             texto.textContent = 'Porque função de alerta é muito simples...';
-            corpo.appendChild(texto);
+            corpo.appendChild(texto); // insere o texto criado acima no h6 recém criado
         });
     </script>
 </body>
